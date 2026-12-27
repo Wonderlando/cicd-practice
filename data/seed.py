@@ -50,7 +50,7 @@ SELECT *
 FROM customers
 WHERE id IN (
     SELECT customer_id FROM valid_orders
-    WHERE order_date >= date('now', '-90 days')
+    WHERE order_date >= date('now', '-9 days')
 );
 """
 
