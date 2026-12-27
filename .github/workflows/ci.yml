@@ -3,8 +3,11 @@ name: CI
 # TODO 1: Replace workflow_dispatch (a manual run button) with two triggers:
 #   - every pull request
 #   - every push to the main branch
-on:
-  workflow_dispatch:
+on: 
+  pull_request:
+  push:
+    branches:
+      - 'main'
 
 permissions:
   contents: read
@@ -18,10 +21,13 @@ jobs:
 
       # TODO 2: Install Python 3.12 with the actions/setup-python@v6 action.
       #         Give it the version using "with:" and "python-version:".
-
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       # TODO 3: Install the project and its dev tools.
       #         It's the same command you ran on your own computer in step 0.
-
+      - run: pip install -e ".[dev]"
       # TODO 4: Check the code style with: ruff check .
-
+      - run: ruff check .
       # TODO 5: Run the tests.
+      - run: pytest
