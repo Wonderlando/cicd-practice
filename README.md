@@ -98,7 +98,7 @@ answer to be right.
 **Done when:** the evals run on a pull request that changes `agent/`, and don't
 run on one that only changes this README.
 
-Editing README
+Editing again
 
 ## Step 6: Deploy it
 
