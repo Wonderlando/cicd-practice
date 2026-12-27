@@ -25,6 +25,8 @@ def main() -> int:
     score = passed / len(cases)
     print(f"\nScore: {score:.2f} (minimum {args.min_score:.2f})")
 
+    if score < args.min_score:
+        return 1
     # TODO: return 1 if the score is below args.min_score.
     # The return value becomes the exit code: 0 means success and anything else
     # means failure. That is how GitHub Actions knows whether a step passed.
