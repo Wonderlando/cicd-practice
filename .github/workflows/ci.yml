@@ -1,0 +1,27 @@
+name: CI
+
+# TODO 1: Replace workflow_dispatch (a manual run button) with two triggers:
+#   - every pull request
+#   - every push to the main branch
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # Each run starts on an empty machine, so first copy your code onto it.
+      - uses: actions/checkout@v6
+
+      # TODO 2: Install Python 3.12 with the actions/setup-python@v6 action.
+      #         Give it the version using "with:" and "python-version:".
+
+      # TODO 3: Install the project and its dev tools.
+      #         It's the same command you ran on your own computer in step 0.
+
+      # TODO 4: Check the code style with: ruff check .
+
+      # TODO 5: Run the tests.

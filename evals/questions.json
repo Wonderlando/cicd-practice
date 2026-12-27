@@ -1,0 +1,6 @@
+[
+  {"question": "How many customers do we have?", "expected": 5},
+  {"question": "How many active customers do we have?", "expected": 2},
+  {"question": "What is our total revenue?", "expected": 215.0},
+  {"question": "How many orders were refunded?", "expected": 1}
+]
