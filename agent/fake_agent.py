@@ -6,7 +6,7 @@ It knows the SQL for a few questions and gives up on the rest.
 from agent.db import run_query
 
 KNOWN_SQL = {
-    "how many customers do we have? hehehe penis": "SELECT COUNT(*) FROM customers",
+    "how many customers do we have?": "SELECT COUNT(*) FROM customers",
     "how many active customers do we have?": "SELECT COUNT(*) FROM active_customers",
     "what is our total revenue?": "SELECT SUM(revenue) FROM valid_orders",
 }

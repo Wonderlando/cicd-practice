@@ -98,6 +98,8 @@ answer to be right.
 **Done when:** the evals run on a pull request that changes `agent/`, and don't
 run on one that only changes this README.
 
+Editing README
+
 ## Step 6: Deploy it
 
 1. Create a Railway service from your GitHub repo.
